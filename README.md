@@ -311,9 +311,11 @@
 <p>The full penetration testing report documents the black-box security assessment conducted against Mediroza General Hospital as part of the Networkwalks Week 4 Capstone Projet.</p>
 <p>It covers the assessment methodology, four project milestones, seven security findings, evidence of exploitation, security impact and recommended remediation measures.</p>
 
+
+<h2>Final Penetration Testing Report</h2>
+
 <p>
-  <strong> Full Report:</strong>
-  <a href="./Mediroza%20General-Hospital%20%20Penetration%20Testing%20Report%20.pdf">
-    View MEDIROZA GENERAL HOSPITAL – BLACK-BOX PENETRATION TESTING REPORT (PDF)
+  <a href="https://docs.google.com/document/d/1S91pNKWORJVoqCHs6D7gn-PnoARJPDsLtPUc0HNJ55I/edit?usp=drivesdk" target="_blank">
+    View MEDIROZA GENERAL HOSPITAL – BLACK-BOX PENETRATION TESTING REPORT
   </a>
 </p>
